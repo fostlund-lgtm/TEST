@@ -151,7 +151,7 @@
           <li>
             <span class="step-num">2</span>
             <h3>Review</h3>
-            <p>We check the documents you provide against each requirement, and give every requirement a status and a RAG rating, citing the evidence.</p>
+            <p>We check the documents you provide against each requirement, and against each other, and give every requirement a status and a RAG rating, citing the evidence.</p>
           </li>
           <li>
             <span class="step-num">3</span>
@@ -200,14 +200,106 @@
           </div>
         </div>
 
-        <div class="report-terms">
+        <h3 class="sub review-sub">How we review</h3>
+        <div class="report-terms report-terms-6">
+          <div><h3>Documents read together</h3><p>Some gaps only show when documents are compared: a client agreement against the schedule of charges and the complaints log, or personal trades against the restricted list.</p></div>
+          <div><h3>Missing is not the same as failed</h3><p>If a document is not provided, we rate the requirement Insufficient evidence and say what would resolve it. We do not assume it is not met.</p></div>
+          <div><h3>Precise findings</h3><p>Each finding states exactly what the evidence shows and its scope, such as which clients a fee difference affects.</p></div>
           <div><h3>Evidence-based</h3><p>Every Amber or Red rating cites the document and location it is based on.</p></div>
-          <div><h3>Based on your documents</h3><p>The report reflects the documents you supply, at the date shown. It states what was not reviewed.</p></div>
+          <div><h3>Based on your documents</h3><p>The report reflects the documents you supply, at the date shown, and lists any requested documents that were not provided.</p></div>
           <div><h3>Recommendations, not remediation</h3><p>The report recommends actions. Drafting policies or fixing systems is not part of the health-check.</p></div>
         </div>
 
-        <!-- SAMPLE REPORT: fictional firm, illustrative only -->
-        <div class="sample">
+        <p class="ai-note">AI tools help us organise and search your documents. Every finding is checked by a named reviewer before the report is released. You can ask for a review without AI tools.</p>
+
+        <!-- SAMPLE REPORTS: fictional firms, illustrative only -->
+        <div class="sample-tabs" role="tablist" aria-label="Sample reports">
+          <button role="tab" id="tab-fca" aria-controls="panel-fca" aria-selected="true">FCA sample</button>
+          <button role="tab" id="tab-sec" aria-controls="panel-sec" aria-selected="false" tabindex="-1">SEC sample</button>
+        </div>
+
+        <div class="sample" role="tabpanel" id="panel-fca" aria-labelledby="tab-fca">
+          <div class="sample-head">
+            <div>
+              <p class="eyebrow">Sample report excerpt</p>
+              <h3>FCA Compliance Health-check &mdash; Kestrelmoor Wealth Partners Ltd</h3>
+            </div>
+            <p class="sample-flag">Illustrative only. Kestrelmoor Wealth Partners Ltd is a fictional firm created for demonstration. This is not a real client report.</p>
+          </div>
+
+          <div class="sample-summary">
+            <div><span class="label">Overall rating</span><span class="rag rag-red">Red</span></div>
+            <div><span class="label">Red items in extract</span><strong>3</strong></div>
+            <div><span class="label">Amber items in extract</span><strong>2</strong></div>
+            <div><span class="label">Documents not provided</span><strong>6</strong></div>
+          </div>
+
+          <h4>Compliance checklist (extract)</h4>
+          <div class="table-scroll">
+            <table class="sample-table">
+              <thead>
+                <tr><th scope="col">Ref</th><th scope="col">Area</th><th scope="col">Requirement</th><th scope="col">Evidence</th><th scope="col">Status</th><th scope="col">RAG</th><th scope="col">Comment</th><th scope="col">Finding</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>FCA-SUP10C-01</td><td>SM&amp;CR</td>
+                  <td>Senior management functions, including the MLRO (SMF17), are performed only by FCA-approved persons, apart from limited temporary cover (SUP 10C).</td>
+                  <td>Org chart p.1&ndash;2; Board minutes 12 Mar, 23 Jun (scanned) and 24 Sep 2026; Responsibilities map v2.4</td><td>Not met</td><td><span class="rag rag-red">Red</span></td>
+                  <td>The Head of Compliance has acted as MLRO since January 2025. The minutes show the SMF17 application was still not submitted in September 2026. The responsibilities map (October 2024) still names the former MLRO.</td><td>F-01</td>
+                </tr>
+                <tr>
+                  <td>FCA-SYSC27-01</td><td>Certification</td>
+                  <td>Staff performing certification functions hold a valid certificate, renewed annually (SYSC 27).</td>
+                  <td>Certification Register, rows C04 and C07</td><td>Not met</td><td><span class="rag rag-red">Red</span></td>
+                  <td>Two client-facing staff have certificates that expired on 19 January and 13 February 2026, and remain in client dealing roles.</td><td>F-02</td>
+                </tr>
+                <tr>
+                  <td>FCA-PRIN2A4-01</td><td>Fees and charges</td>
+                  <td>Products and services provide fair value; charges are applied as agreed with clients (PRIN 2A.4).</td>
+                  <td>Client Agreement v2023, s.4; Schedule of Charges 2026; Complaints Log CMP-26-007 and -013</td><td>Not met</td><td><span class="rag rag-red">Red</span></td>
+                  <td>The agreement sets 0.85% with 30 days&rsquo; notice of changes. The schedule applies a tiered charge of 0.95% on the first &pound;500,000 from April 2024, so clients on these terms with portfolios under &pound;1m pay more than agreed. No evidence of notice was provided.</td><td>F-03</td>
+                </tr>
+                <tr>
+                  <td>FCA-DISP1-01</td><td>Complaints</td>
+                  <td>A final response, or a written explanation, is sent within eight weeks of receipt (DISP 1.6.2).</td>
+                  <td>Complaints Policy POL-04, s.3; Complaints Log 2026</td><td>Partially met</td><td><span class="rag rag-amber">Amber</span></td>
+                  <td>The policy sets the correct timescales. In operation, three final responses were sent on days 71&ndash;79; the log records no holding letter for one of them and has no field to record holding letters for the others.</td><td>F-04</td>
+                </tr>
+                <tr>
+                  <td>FCA-SYSC6-01</td><td>Financial crime</td>
+                  <td>The MLRO reports at least annually to senior management on the operation of AML systems and controls (SYSC 6.3).</td>
+                  <td>Document request list; Board minutes 2026</td><td>Insufficient evidence</td><td><span class="rag rag-amber">Amber</span></td>
+                  <td>No MLRO report was provided, and none is recorded in the 2026 Board minutes. Provide the latest MLRO report to resolve.</td><td>F-05</td>
+                </tr>
+                <tr>
+                  <td>FCA-SYSC8-01</td><td>Outsourcing</td>
+                  <td>Critical outsourcing to the custodian has due diligence, audit and access rights, an exit plan and regular review (SYSC 8.1).</td>
+                  <td>Outsourcing Register, row OUT-01</td><td>Met</td><td><span class="rag rag-green">Green</span></td>
+                  <td>Register records due diligence in February 2026, audit and access rights, a documented exit plan and a completed annual review.</td><td>&ndash;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Action recommendations (extract)</h4>
+          <div class="table-scroll">
+            <table class="sample-table">
+              <thead>
+                <tr><th scope="col">Action</th><th scope="col">Finding</th><th scope="col">Action</th><th scope="col">Suggested owner</th><th scope="col">Priority</th><th scope="col">Evidence of completion</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>A-01</td><td>F-01</td><td>Submit the SMF17 application for the acting MLRO to the FCA.</td><td>Head of Compliance</td><td><span class="rag rag-red">Red</span></td><td>FCA submission confirmation.</td></tr>
+                <tr><td>A-02</td><td>F-02</td><td>Assess fitness and propriety for the two staff and issue certificates, or remove them from certification functions.</td><td>COO</td><td><span class="rag rag-red">Red</span></td><td>Updated Certification Register with new assessment dates.</td></tr>
+                <tr><td>A-03</td><td>F-03</td><td>Identify clients charged above their agreed rate and quantify the difference for each.</td><td>Finance Director</td><td><span class="rag rag-red">Red</span></td><td>Board paper listing affected clients and amounts.</td></tr>
+                <tr><td>A-04</td><td>F-04</td><td>Add a holding-letter date field and a week-six check to the Complaints Log.</td><td>Head of Client Operations</td><td><span class="rag rag-amber">Amber</span></td><td>Updated Complaints Log template.</td></tr>
+                <tr><td>A-05</td><td>F-05</td><td>Provide the latest MLRO annual report.</td><td>MLRO</td><td><span class="rag rag-amber">Amber</span></td><td>MLRO report and the minute recording its receipt.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small-note">Rule references in this sample are summarised for illustration. This sample does not constitute legal or regulatory advice.</p>
+        </div>
+
+        <div class="sample" role="tabpanel" id="panel-sec" aria-labelledby="tab-sec" hidden>
           <div class="sample-head">
             <div>
               <p class="eyebrow">Sample report excerpt</p>
