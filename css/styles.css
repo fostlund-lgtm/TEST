@@ -6,8 +6,9 @@
   --line: #dde3ea;
   --bg: #ffffff;
   --tint: #f4f6f9;
-  --accent: #b8975a;
-  --accent-dark: #9a7b43;
+  --accent: #701b45;              /* RGB 112, 27, 69 */
+  --accent-dark: #701b45;
+  --accent-on-dark: #c98aa8;       /* lighter tint of the accent, for text and lines on navy */
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --max: 1180px;
@@ -68,7 +69,7 @@ p { margin: 0 0 1em; }
 .brand-name { font-weight: 600; letter-spacing: .14em; font-size: 1.02rem; color: var(--ink); }
 .brand-name span { color: var(--accent-dark); }
 .brand-name.light { color: #fff; }
-.brand-name.light span { color: var(--accent); }
+.brand-name.light span { color: var(--accent-on-dark); }
 
 .site-nav { display: flex; align-items: center; gap: 34px; }
 .site-nav a:not(.btn) {
@@ -105,11 +106,11 @@ p { margin: 0 0 1em; }
   letter-spacing: .12em; text-transform: uppercase; padding-bottom: 18px;
   border-bottom: 1px solid rgba(255,255,255,.12);
 }
-.status { color: var(--accent); }
+.status { color: var(--accent-on-dark); }
 .panel-list { list-style: none; padding: 0; margin: 20px 0 24px; }
 .panel-list li { display: flex; align-items: center; gap: 12px; padding: 10px 0; font-size: .96rem; border-bottom: 1px solid rgba(255,255,255,.06); }
-.dot { width: 8px; height: 8px; border: 1.5px solid var(--accent); transform: rotate(45deg); flex: none; }
-.panel-vector { width: 100%; height: 70px; color: var(--accent); opacity: .9; }
+.dot { width: 8px; height: 8px; border: 1.5px solid var(--accent-on-dark); transform: rotate(45deg); flex: none; }
+.panel-vector { width: 100%; height: 70px; color: var(--accent-on-dark); opacity: .9; }
 
 /* Strip */
 .strip { border-bottom: 1px solid var(--line); }
@@ -140,13 +141,13 @@ p { margin: 0 0 1em; }
 /* Approach */
 .section-dark { background: var(--ink); color: #c7d2de; }
 .section-dark h2, .section-dark h3 { color: #fff; }
-.section-dark .eyebrow { color: var(--accent); }
+.section-dark .eyebrow { color: var(--accent-on-dark); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; counter-reset: s; }
 .steps li { padding: 0 32px 0 0; position: relative; }
 .steps li + li { padding-left: 32px; border-left: 1px solid rgba(255,255,255,.12); }
 .step-num {
   display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center;
-  border: 1px solid var(--accent); color: var(--accent); font-family: var(--serif); font-size: 1.1rem; margin-bottom: 24px;
+  border: 1px solid var(--accent-on-dark); color: var(--accent-on-dark); font-family: var(--serif); font-size: 1.1rem; margin-bottom: 24px;
 }
 .steps p { font-size: .96rem; margin: 0; }
 
