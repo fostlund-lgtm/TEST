@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How we protect your data | COMPLIVECTOR</title>
+  <meta name="description" content="How COMPLIVECTOR protects client documents: storage, encryption, access, AI use, security testing, retention and deletion.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="COMPLIVECTOR home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 23 L23 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+          <path d="M13 8 H23 V18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+        </svg>
+        <span class="brand-name">COMPLI<span>VECTOR</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#approach">Approach</a>
+        <a href="index.html#report">The Report</a>
+        <a href="index.html#sectors">Sectors</a>
+        <a href="index.html#advisors">Advisors</a>
+        <a href="index.html#firm">The Firm</a>
+        <a href="index.html#contact" class="btn btn-small">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="section legal-page">
+      <div class="container legal-inner">
+        <p class="eyebrow">Data protection</p>
+        <h1>How we protect your data</h1>
+        <p class="lead">Client documents are confidential. They can include policies, registers, board minutes and regulatory correspondence. This page explains how we protect them.</p>
+        <p class="updated">Last updated: <mark class="placeholder">[DATE]</mark></p>
+
+        <h2>Where your documents are stored</h2>
+        <p>Documents are uploaded to <mark class="placeholder">[INTAKE TOOL]</mark>, an encrypted file-request service. Only the people named on your engagement can access them. <mark class="placeholder">[INTAKE TOOL]</mark> stores data in <mark class="placeholder">[REGION]</mark>.</p>
+        <p>From the launch of our client platform, documents will be stored in Amazon S3 in the AWS region chosen for your firm: London for UK clients and a US region for US clients. Each client&rsquo;s files will be kept separate from other clients&rsquo; files, with their own encryption key. We will update this page when the platform launches.</p>
+
+        <h2>Encryption</h2>
+        <ul>
+          <li><strong>In transit:</strong> all connections use TLS 1.2 or later, with TLS 1.3 preferred. Our website uses HSTS.</li>
+          <li><strong>At rest, today:</strong> documents are encrypted by <mark class="placeholder">[INTAKE TOOL]</mark>.</li>
+          <li><strong>At rest, from platform launch:</strong> documents in Amazon S3 are encrypted with AES-256 by default. We will move each engagement to its own encryption key managed in AWS Key Management Service, so that an engagement&rsquo;s data can be deleted independently.</li>
+        </ul>
+
+        <h2>Who can see your documents</h2>
+        <ul>
+          <li>Access is denied by default. You can see only the documents for engagements you are named on.</li>
+          <li>Every member of our staff uses multi-factor authentication.</li>
+          <li>Each engagement has its own access list, reviewed on a set schedule.</li>
+          <li>Platform administrators cannot open client documents. In an emergency, access requires approval from a second person, and every use is logged and alerted.</li>
+        </ul>
+
+        <h2>How we use AI</h2>
+        <p>We use Claude, made by Anthropic, to help our advisors find and organise evidence and to draft findings. We do not use consumer AI apps with client documents.</p>
+        <ul>
+          <li><strong>No training on your data.</strong> Anthropic does not use inputs or outputs from its commercial products to train its models by default.</li>
+          <li><strong>Anthropic acts as our processor.</strong> It processes data only on our instructions, to provide the service.</li>
+          <li><strong>Only your documents.</strong> The AI tools see only the documents in your engagement. They do not search the internet or other clients&rsquo; files.</li>
+          <li><strong>Human check on every finding.</strong> An advisor checks every AI-assisted finding against its source document before it appears in a report. A senior advisor signs off the report.</li>
+          <li><strong>No-AI option.</strong> You can ask for a health-check without AI support. <mark class="placeholder">[PRICE AND TIMING EFFECT]</mark></li>
+          <li><strong>Personal data.</strong> We remove personal data from documents where the review does not need it.</li>
+        </ul>
+
+        <h2>Security testing</h2>
+        <ul>
+          <li>We will commission an independent penetration test of the client platform before it handles client documents, and at least once a year after launch. The test covers the web application and its AI features, including prompt injection and data leakage.</li>
+          <li>We will share a summary of the results with clients on request, under a non-disclosure agreement.</li>
+          <li>Code changes are checked automatically for security issues before release.</li>
+        </ul>
+
+        <h2>Keeping data and deleting it</h2>
+        <ul>
+          <li>Documents are kept for <mark class="placeholder">[RETENTION PERIOD]</mark> after the report is delivered, unless your engagement letter sets a different period.</li>
+          <li>At the end of that period, documents, extracted text, search indexes, AI logs and backups are deleted. Backups are deleted on their expiry schedule.</li>
+          <li>On request, we will provide a certificate confirming deletion.</li>
+        </ul>
+
+        <h2>If something goes wrong</h2>
+        <p>If we discover a security incident that affects your data, we will tell you without undue delay, and within <mark class="placeholder">[72 HOURS]</mark> of confirming it, so that you can meet your own reporting duties.</p>
+
+        <h2>Security information for your due diligence</h2>
+        <p>On request, under a non-disclosure agreement, we will provide:</p>
+        <ul>
+          <li>a summary of our security controls;</li>
+          <li>our list of sub-processors, meaning the third-party services that process client data;</li>
+          <li>our data processing agreement;</li>
+          <li>the penetration test summary, once it is available.</li>
+        </ul>
+
+        <p class="legal-contact">Contact: <mark class="placeholder">[SECURITY CONTACT EMAIL]</mark></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-name light">COMPLI<span>VECTOR</span></span>
+        <p>FCA, SEC and NFA compliance health-checks.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#approach">Approach</a>
+        <a href="index.html#report">The Report</a>
+        <a href="index.html#sectors">Sectors</a>
+        <a href="index.html#advisors">Advisors</a>
+        <a href="index.html#firm">The Firm</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="data-protection.html" aria-current="page">Data protection</a>
+      </nav>
+    </div>
+    <div class="container footer-legal">
+      <p>&copy; <span id="year"></span> COMPLIVECTOR. All rights reserved.</p>
+      <p>The information on this website is for general information only and does not constitute legal or regulatory advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

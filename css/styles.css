@@ -351,3 +351,17 @@ p { margin: 0 0 1em; }
   .team-cards, .advisor-row-list { grid-template-columns: 1fr; }
   .advisor-row-head { flex-direction: column; gap: 8px; }
 }
+
+/* Data protection page */
+.legal-page { padding-top: 80px; }
+.legal-inner { max-width: 820px; }
+.legal-inner h1 { margin-bottom: .4em; }
+.legal-inner .lead { margin-bottom: 1rem; }
+.legal-inner .updated { color: var(--muted); font-size: .92rem; padding-bottom: 32px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.legal-inner h2 { font-size: 1.5rem; margin: 48px 0 16px; }
+.legal-inner ul { padding-left: 1.2em; margin: 0 0 1em; }
+.legal-inner li { margin-bottom: .6em; }
+.legal-inner li::marker { color: var(--accent); }
+.legal-contact { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-weight: 600; color: var(--ink); }
+.ai-note a { color: var(--ink); text-underline-offset: 3px; }
+.placeholder { background: #fff3b0; color: #5c4400; padding: 0 3px; font-weight: 600; }

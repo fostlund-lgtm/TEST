@@ -22,6 +22,7 @@
 
   // Contact form: validates, then opens the visitor's email client.
   var form = document.getElementById('contact-form');
+  if (form) {
   var status = form.querySelector('.form-status');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -39,6 +40,7 @@
       encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     status.textContent = 'Your email client should now open with your enquiry.';
   });
+  }
 })();
 
 // Sample report tabs
