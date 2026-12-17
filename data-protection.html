@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How we protect your data | COMPLIVECTOR</title>
+  <title>Data security | COMPLIVECTOR</title>
   <meta name="description" content="How COMPLIVECTOR protects client documents: storage, encryption, access, AI use, security testing, retention and deletion.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,72 +44,156 @@
   </header>
 
   <main id="main">
-    <article class="section legal-page">
-      <div class="container legal-inner">
-        <p class="eyebrow">Data protection</p>
-        <h1>How we protect your data</h1>
-        <p class="lead">Client documents are confidential. They can include policies, registers, board minutes and regulatory correspondence. This page explains how we protect them.</p>
-        <p class="updated">Last updated: <mark class="placeholder">[DATE]</mark></p>
-
-        <h2>Where your documents are stored</h2>
-        <p>Documents are uploaded to <mark class="placeholder">[INTAKE TOOL]</mark>, an encrypted file-request service. Only the people named on your engagement can access them. <mark class="placeholder">[INTAKE TOOL]</mark> stores data in <mark class="placeholder">[REGION]</mark>.</p>
-        <p>From the launch of our client platform, documents will be stored in Amazon S3 in the AWS region chosen for your firm: London for UK clients and a US region for US clients. Each client&rsquo;s files will be kept separate from other clients&rsquo; files, with their own encryption key. We will update this page when the platform launches.</p>
-
-        <h2>Encryption</h2>
-        <ul>
-          <li><strong>In transit:</strong> all connections use TLS 1.2 or later, with TLS 1.3 preferred. Our website uses HSTS.</li>
-          <li><strong>At rest, today:</strong> documents are encrypted by <mark class="placeholder">[INTAKE TOOL]</mark>.</li>
-          <li><strong>At rest, from platform launch:</strong> documents in Amazon S3 are encrypted with AES-256 by default. We will move each engagement to its own encryption key managed in AWS Key Management Service, so that an engagement&rsquo;s data can be deleted independently.</li>
-        </ul>
-
-        <h2>Who can see your documents</h2>
-        <ul>
-          <li>Access is denied by default. You can see only the documents for engagements you are named on.</li>
-          <li>Every member of our staff uses multi-factor authentication.</li>
-          <li>Each engagement has its own access list, reviewed on a set schedule.</li>
-          <li>Platform administrators cannot open client documents. In an emergency, access requires approval from a second person, and every use is logged and alerted.</li>
-        </ul>
-
-        <h2>How we use AI</h2>
-        <p>We use Claude, made by Anthropic, to help our advisors find and organise evidence and to draft findings. We do not use consumer AI apps with client documents.</p>
-        <ul>
-          <li><strong>No training on your data.</strong> Anthropic does not use inputs or outputs from its commercial products to train its models by default.</li>
-          <li><strong>Anthropic acts as our processor.</strong> It processes data only on our instructions, to provide the service.</li>
-          <li><strong>Only your documents.</strong> The AI tools see only the documents in your engagement. They do not search the internet or other clients&rsquo; files.</li>
-          <li><strong>Human check on every finding.</strong> An advisor checks every AI-assisted finding against its source document before it appears in a report. A senior advisor signs off the report.</li>
-          <li><strong>No-AI option.</strong> You can ask for a health-check without AI support. <mark class="placeholder">[PRICE AND TIMING EFFECT]</mark></li>
-          <li><strong>Personal data.</strong> We remove personal data from documents where the review does not need it.</li>
-        </ul>
-
-        <h2>Security testing</h2>
-        <ul>
-          <li>We will commission an independent penetration test of the client platform before it handles client documents, and at least once a year after launch. The test covers the web application and its AI features, including prompt injection and data leakage.</li>
-          <li>We will share a summary of the results with clients on request, under a non-disclosure agreement.</li>
-          <li>Code changes are checked automatically for security issues before release.</li>
-        </ul>
-
-        <h2>Keeping data and deleting it</h2>
-        <ul>
-          <li>Documents are kept for <mark class="placeholder">[RETENTION PERIOD]</mark> after the report is delivered, unless your engagement letter sets a different period.</li>
-          <li>At the end of that period, documents, extracted text, search indexes, AI logs and backups are deleted. Backups are deleted on their expiry schedule.</li>
-          <li>On request, we will provide a certificate confirming deletion.</li>
-        </ul>
-
-        <h2>If something goes wrong</h2>
-        <p>If we discover a security incident that affects your data, we will tell you without undue delay, and within <mark class="placeholder">[72 HOURS]</mark> of confirming it, so that you can meet your own reporting duties.</p>
-
-        <h2>Security information for your due diligence</h2>
-        <p>On request, under a non-disclosure agreement, we will provide:</p>
-        <ul>
-          <li>a summary of our security controls;</li>
-          <li>our list of sub-processors, meaning the third-party services that process client data;</li>
-          <li>our data processing agreement;</li>
-          <li>the penetration test summary, once it is available.</li>
-        </ul>
-
-        <p class="legal-contact">Contact: <mark class="placeholder">[SECURITY CONTACT EMAIL]</mark></p>
+    <section class="ds-hero">
+      <div class="container ds-hero-inner">
+        <div>
+          <p class="eyebrow">Compliance health-check</p>
+          <h1>Data security</h1>
+          <p class="ds-hero-lead">How we protect your data when you complete a compliance health-check.</p>
+        </div>
+        <svg class="ds-shield" viewBox="0 0 120 140" aria-hidden="true">
+          <path d="M60 6l46 16v38c0 32-20 58-46 72C34 118 14 92 14 60V22z" fill="rgba(255,255,255,.06)" stroke="currentColor" stroke-width="2.5"/>
+          <path d="M60 18l35 12v30c0 25-15 46-35 58-20-12-35-33-35-58V30z" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/>
+          <rect x="42" y="62" width="36" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+          <path d="M49 62v-8a11 11 0 0 1 22 0v8" fill="none" stroke="currentColor" stroke-width="2.5"/>
+          <circle cx="60" cy="74" r="3.5" fill="currentColor"/><path d="M60 77v6" stroke="currentColor" stroke-width="2.5"/>
+        </svg>
       </div>
-    </article>
+    </section>
+
+    <section class="container ds-process" aria-labelledby="process-heading">
+      <div class="ds-process-intro">
+        <h2 id="process-heading">The compliance health-check process</h2>
+        <p>A secure, four-step process from your document request to your final report.</p>
+      </div>
+      <ol class="ds-steps">
+            <li>
+              <span class="ds-step-icon"><svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span class="ds-step-num">1</span></span>
+              <h3>Document request</h3>
+              <p>We send a tailored list of documents we need for your health-check.</p>
+            </li>
+            <li>
+              <span class="ds-step-icon"><svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h-.5A4.5 4.5 0 0 1 6 9.05 6 6 0 0 1 17.6 8.2 4.9 4.9 0 0 1 17.5 18H17"/><path d="M12 20v-8M9 14.5l3-3 3 3"/></svg><span class="ds-step-num">2</span></span>
+              <h3>Document upload on secure portal</h3>
+              <p>You upload your documents through our encrypted, access-controlled portal.</p>
+            </li>
+            <li>
+              <span class="ds-step-icon"><svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21H10"/><path d="M14 3l5 5v3M14 3v5h5M8 9h3M8 12h4M8 15h2"/><circle cx="15.5" cy="16.5" r="3"/><path d="M17.7 18.7L20 21"/></svg><span class="ds-step-num">3</span></span>
+              <h3>Document review</h3>
+              <p>Our advisors review your documents (with optional, secure AI support) and validate all findings.</p>
+            </li>
+            <li>
+              <span class="ds-step-icon"><svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8M8 10h8M9 17v-2M12 17v-4M15 17v-3"/></svg><span class="ds-step-num">4</span></span>
+              <h3>Report issuance on portal</h3>
+              <p>Your compliance health-check report is issued on the portal, with access restricted to the named people on your engagement.</p>
+            </li>
+      </ol>
+    </section>
+
+    <div class="container ds-body">
+      <div class="ds-intro">
+        <h2 class="ds-title">How we protect your data</h2>
+        <p>Client documents are confidential. They can include policies, registers, board minutes and regulatory correspondence. This page explains how we protect them.</p>
+        <p class="ds-updated"><svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4"/></svg> Last updated: <mark class="placeholder">[DATE]</mark></p>
+      </div>
+      <div class="ds-grid">
+        <div class="ds-col">
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>
+            <div>
+              <h2>Where your documents are stored</h2>
+              <p>Documents are uploaded to <mark class="placeholder">[INTAKE TOOL]</mark>, an encrypted file-request service. Only the people named on your engagement can access them. <mark class="placeholder">[INTAKE TOOL]</mark> stores data in <mark class="placeholder">[REGION]</mark>.</p>
+              <p>From the launch of our client platform, documents will be stored in Amazon S3 in the AWS region chosen for your firm: London for UK clients and a US region for US clients. Each client&rsquo;s files will be kept separate from other clients&rsquo; files, with their own encryption key. We will update this page when the platform launches.</p>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.3"/><path d="M12 16.3V18"/></svg>
+            <div>
+              <h2>Encryption</h2>
+              <ul>
+                <li><strong>In transit:</strong> all connections use TLS 1.2 or later, with TLS 1.3 preferred. Our website uses HSTS.</li>
+                <li><strong>At rest, today:</strong> documents are encrypted by <mark class="placeholder">[INTAKE TOOL]</mark>.</li>
+                <li><strong>At rest, from platform launch:</strong> documents in Amazon S3 are encrypted with AES-256 by default. We will move each engagement to its own encryption key managed in AWS Key Management Service, so that an engagement&rsquo;s data can be deleted independently.</li>
+              </ul>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="2.6"/><circle cx="5.5" cy="9.5" r="2"/><circle cx="18.5" cy="9.5" r="2"/><path d="M7.5 19a4.5 4.5 0 0 1 9 0M2 18.5a3.5 3.5 0 0 1 5-3.2M22 18.5a3.5 3.5 0 0 0-5-3.2"/></svg>
+            <div>
+              <h2>Who can see your documents</h2>
+              <ul>
+                <li>Access is denied by default. You can see only the documents for engagements you are named on.</li>
+                <li>Every member of our staff uses multi-factor authentication.</li>
+                <li>Each engagement has its own access list, reviewed on a set schedule.</li>
+                <li>Platform administrators cannot open client documents. In an emergency, access requires approval from a second person, and every use is logged and alerted.</li>
+              </ul>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h16M9.5 6.5V4h5v2.5M6.5 6.5l1 13.5h9l1-13.5M10.5 10v7M13.5 10v7"/></svg>
+            <div>
+              <h2>Keeping data and deleting it</h2>
+              <ul>
+                <li>Documents are kept for <mark class="placeholder">[RETENTION PERIOD]</mark> after the report is delivered, unless your engagement letter sets a different period.</li>
+                <li>At the end of that period, documents, extracted text, search indexes, AI logs and backups are deleted. Backups are deleted on their expiry schedule.</li>
+                <li>On request, we will provide a certificate confirming deletion.</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+        <div class="ds-col">
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5l1.6 4.9L16.5 10l-4.9 1.6L10 16.5l-1.6-4.9L3.5 10l4.9-1.6z"/><path d="M18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8z"/></svg>
+            <div>
+              <h2>How we use AI</h2>
+              <p>We use Claude, made by Anthropic, to help our advisors find and organise evidence and to draft findings. We do not use consumer AI apps with client documents.</p>
+              <ul class="ds-checks">
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>No training on your data.</strong> Anthropic does not use inputs or outputs from its commercial products to train its models by default.</span></li>
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>Anthropic acts as our processor.</strong> It processes data only on our instructions, to provide the service.</span></li>
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>Only your documents.</strong> The AI tools see only the documents in your engagement. They do not search the internet or other clients&rsquo; files.</span></li>
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>Human check on every finding.</strong> An advisor checks every AI-assisted finding against its source document before it appears in a report. A senior advisor signs off the report.</span></li>
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>No-AI option.</strong> You can ask for a health-check without AI support. <mark class="placeholder">[PRICE AND TIMING EFFECT]</mark></span></li>
+                <li><svg class="ds-check" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.3l2.7 2.7L14.2 7.5"/></svg><span><strong>Personal data.</strong> We remove personal data from documents where the review does not need it.</span></li>
+              </ul>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1"/><path d="M2 19h20"/></svg>
+            <div>
+              <h2>Security testing</h2>
+              <ul>
+                <li>We will commission an independent penetration test of the client platform before it handles client documents, and at least once a year after launch. The test covers the web application and its AI features, including prompt injection and data leakage.</li>
+                <li>We will share a summary of the results with clients on request, under a non-disclosure agreement.</li>
+                <li>Code changes are checked automatically for security issues before release.</li>
+              </ul>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg>
+            <div>
+              <h2>If something goes wrong</h2>
+              <p>If we discover a security incident that affects your data, we will tell you without undue delay, and within <mark class="placeholder">[72 HOURS]</mark> of confirming it, so that you can meet your own reporting duties.</p>
+            </div>
+          </section>
+          <section class="ds-card">
+            <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg>
+            <div>
+              <h2>Security information for your due diligence</h2>
+              <p>On request, under a non-disclosure agreement, we will provide:</p>
+              <ul>
+                <li>a summary of our security controls;</li>
+                <li>our list of sub-processors, meaning the third-party services that process client data;</li>
+                <li>our data processing agreement;</li>
+                <li>the penetration test summary, once it is available.</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="ds-contact">
+        <svg class="ds-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><strong>Contact</strong><span class="ds-divider" aria-hidden="true"></span><mark class="placeholder">[SECURITY CONTACT EMAIL]</mark>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
